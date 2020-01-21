@@ -12,6 +12,10 @@
 
 #### 3. 추후계획
 * 시간이 된다면 Client의 sessionID를 DB에 저장하고 서버에서 관리하도록 구현할 예정이다.
+
+#### 4. LoginCode Url
+https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/java/com/board/project/blockboard/controller/UserController.java
+
 ---
 # 게시글 CRUD
 #### 1. 스펙사항
@@ -37,3 +41,6 @@
    `<select id="getBoard_id" parameterType="hashmap" resultType="com.board.project.blockboard.dto.BoardDTO">`
 
    `url: jdbc:mysql://localhost:3306/block_board?serverTimezone=UTC&characterEncoding=utf8`
+
+#### 3. PostController Url
+https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/java/com/board/project/blockboard/controller/PostController.java
