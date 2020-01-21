@@ -69,5 +69,3 @@
   * [CommentController.java](https://github.com/han-sy/intern-2020/blob/comments/blockboard/src/main/java/com/board/project/blockboard/controller/CommentController.java)
   * [CommentMapper.xml](https://github.com/han-sy/intern-2020/blob/comments/blockboard/src/main/resources/mybatis/mapper/CommentMapper.xml)
   * [CommentService.java](https://github.com/han-sy/intern-2020/blob/comments/blockboard/src/main/java/com/board/project/blockboard/service/CommentService.java)
-
-### 추후 계획
