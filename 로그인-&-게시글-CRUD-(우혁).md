@@ -18,7 +18,7 @@
   * 서버 확장문제에서 자유롭다.
   * XSS나 쿠키 위변조를 막을 수 있다.
 
-* 단점
+* **단점**
 
   * 쿠키탈취는 비밀번호를 탈취당하는 것과 똑같기에 해결 방법이 없다.
   * 서버에서 클라이언트 각각의 토큰을 강제로 만료시키지 못한다.
@@ -39,8 +39,9 @@
 
 #### 3. LoginCode Url
 
-* [UserController.java](https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/java/com/board/project/blockboard/controller/UserController.java)
-
+* [UserController.java](https://github.com/han-sy/intern-2020/blob/feature/postAjax/blockboard/src/main/java/com/board/project/blockboard/controller/UserController.java)
+* [JwtService.java](https://github.com/han-sy/intern-2020/blob/feature/postAjax/blockboard/src/main/java/com/board/project/blockboard/service/JwtService.java)
+* [UserService.java](https://github.com/han-sy/intern-2020/blob/feature/postAjax/blockboard/src/main/java/com/board/project/blockboard/service/UserService.java)
 ---
 
 # 게시글 CRUD
