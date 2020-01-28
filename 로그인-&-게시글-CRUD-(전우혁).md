@@ -82,6 +82,6 @@
 
 #### 3. 관련 코드 URL
 
-[PostController.java](https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/java/com/board/project/blockboard/controller/PostController.java)
-[postEvent.js](https://github.com/han-sy/intern-2020/blob/feature/postAjax/blockboard/src/main/resources/static/js/event/postEvent.js)
-[postAjax.js](https://github.com/han-sy/intern-2020/blob/feature/postAjax/blockboard/src/main/resources/static/js/ajax/postAjax.js)
+* [PostController.java](https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/java/com/board/project/blockboard/controller/PostController.java)
+* [postEvent.js](https://github.com/han-sy/intern-2020/blob/feature/postAjax/blockboard/src/main/resources/static/js/event/postEvent.js)
+* [postAjax.js](https://github.com/han-sy/intern-2020/blob/feature/postAjax/blockboard/src/main/resources/static/js/ajax/postAjax.js)
