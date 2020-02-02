@@ -2,30 +2,37 @@
 
 * 관리자 로그인시에만 기능 ON/OFF가 가능합니다.
 
+  * 관리자외 회원의 로그인 시에는 아래와같은 "사용중인 기능" 이라는 드롭다운이 보이지않습니다. 
+
 * 새로운 기능을 추가시 자동적으로 체크 목록에 추가되어 보입니다.
 
-* 기능 목록을 조회하는 SQL
+* 기능 목록을 조회하는 SQL 
+
+  * boardfunction 테이블에 새로운 기능을 추가시 관리자 기능 on/off 화면에 바로 반영되도록 설계하였습니다.
 
   ~~~sql
-  SELECT  boardfunction.function_id as functionID,
-                  ifnull(functioncheck.company_id,0) as companyID,
-                  boardfunction.function_name as functionName,
-                  functioncheck.function_data as functionData
-          FROM BoardFunction boardfunction
-          LEFT OUTER JOIN FunctionCheck functioncheck
-          ON boardfunction.function_id = functioncheck.function_id
-          AND functioncheck.company_id = #{companyID};
+  SELECT boardfunction.function_id           AS functionID,
+         Ifnull(functioncheck.company_id, 0) AS companyID,
+         boardfunction.function_name         AS functionName,
+         functioncheck.function_data         AS functionData
+  FROM   boardfunction boardfunction
+         LEFT OUTER JOIN functioncheck functioncheck
+                       ON boardfunction.function_id = functioncheck.function_id
+                                 AND functioncheck.company_id = #{companyID};
   ~~~
 
-* 다수 기능을 동시에 수정시 한번에 적용되며 게시판 상단에 update되어 나타냅니다.
+* 다수 기능을 동시에 수정시 한번에 적용되며 "사용중인 기능" 드롭다운 메뉴 하단에서 확인가능합니다.
 
-* 현재 구현 중 고민사항
+* 기능 조회는 아래사진과 같이 가능합니다.
+  ![image](https://user-images.githubusercontent.com/36303777/73608867-54d43780-460b-11ea-9b1e-372e7543a9c4.png)
 
-  * 기능 on/off 여부를 확인시 현재는 상단에 있는 태그문 속성을 통해 확인하는데 보안상 문제가 있어 수정을 어떻게 할지 방법을 고민중에 있습니다. 
+* 기능변경은 아래사진과 같이 보입니다.
+  ![image-20200202223245701](C:\Users\dongwook\AppData\Roaming\Typora\typora-user-images\image-20200202223245701.png)
 
-* 기능 ON/OFF 구현 링크
 
-  * [FunctionController.java](https://github.com/han-sy/intern-2020/blob/comments/blockboard/src/main/java/com/board/project/blockboard/controller/FunctionController.java)
-  * [FunctionMapper.xml](https://github.com/han-sy/intern-2020/blob/comments/blockboard/src/main/resources/mybatis/mapper/FunctionMapper.xml)
-  * [FunctionService.java](https://github.com/han-sy/intern-2020/blob/comments/blockboard/src/main/java/com/board/project/blockboard/service/FunctionService.java)
-  * [FunctionEvent.js](https://github.com/han-sy/intern-2020/blob/comments/blockboard/src/main/resources/static/js/event/functionEvent.js)
+
+* 관리자 이외의 인원의 기능 on/off 방지
+  * 가장 중요한 것은 관리자 이외의 인원이 디비로 기능 on/off 업데이트를 진행하는것이라고 생각되었습니다.
+  * 결과적으로 타인이 해당 관리자 계정에 접속이 불가하다면 악의적인 변경이 불가하다고 생각하며
+  * 관리자외 로그인시에는 해당메뉴가 보이지 않기 때문에
+  * **관리자 여부 확인을 통해 관리자가 접근가능한 메뉴들을 hidden으로 처리하여 일반 사용자는 접근이 불가하도록 하였습니다.**
