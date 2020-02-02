@@ -1,9 +1,33 @@
 ## 댓글
 
-* 현재 댓글은 단순히 받아오기만 완료한 상태입니다.
+#### 1. 댓글조회
+
+* 댓글기능이 "ON"일 경우에만 조회가 가능합니다.
+* 댓글 갯수를 조회할수 있습니다.
+  * 댓글 갯수는 댓글갯수 + 답글개수 입니다. 
+
+#### 2. 댓글 추가
+
+#### 3. 댓글 삭제
+
+#### 4. 댓글 수정
 
 
-* 댓글 구현 링크
-  * [CommentController.java](https://github.com/han-sy/intern-2020/blob/comments/blockboard/src/main/java/com/board/project/blockboard/controller/CommentController.java)
-  * [CommentMapper.xml](https://github.com/han-sy/intern-2020/blob/comments/blockboard/src/main/resources/mybatis/mapper/CommentMapper.xml)
-  * [CommentService.java](https://github.com/han-sy/intern-2020/blob/comments/blockboard/src/main/java/com/board/project/blockboard/service/CommentService.java)
+
+
+
+
+
+## 답글
+
+#### 1. 댓글조회
+
+#### 2. 댓글 추가
+
+#### 3. 답글 삭제
+
+* 댓글과 통일됩니다.
+
+#### 4. 답글 수정
+
+* 댓글과 통일됩니다.
