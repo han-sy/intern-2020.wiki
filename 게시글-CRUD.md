@@ -37,7 +37,7 @@
   * 'Post' 테이블의 'post_content' Column만 Character Set을 'utf8' -> 'utf8mb4'로 변경, Collate = 'utf8mb4_unicode_ci'로 변경.
  * XSS 공격을 막기위해 EscapeHtml 내용과 UnescapeHtml 내용을 각각 따로 데이터베이스에 저장하였다.
 
-## 3. 관련 코드 link
+## 3. 관련 코드 링크
 
 * [PostController.java](https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/java/com/board/project/blockboard/controller/PostController.java)
 * [PostService.java](https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/java/com/board/project/blockboard/service/PostService.java)
