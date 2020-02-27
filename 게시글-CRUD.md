@@ -1,6 +1,7 @@
+
 # 게시글 CRUD
 
-#### 1. 스펙사항
+## 1. 스펙사항
 
 * SPA 구조로 페이지 동작을 구현하여 페이지 전환없이 그 창에서 게시글 작성/수정/삭제가 가능하다.
 * CKEditor 4 를 사용하여 게시글 내용을 입력 받도록 하였다.
@@ -19,7 +20,7 @@
     * 검색한 결과는 게시글 목록창에 표시된다.
     * 검색한 결과는 [게시판 이름], [게시글 제목], [작성자], [작성 시간] 으로 표시된다.
 
-#### 2. 개발이슈
+## 2. 개발이슈
 
 * 게시글 삽입 쿼리 개발 이슈
 
@@ -36,12 +37,9 @@
   * 'Post' 테이블의 'post_content' Column만 Character Set을 'utf8' -> 'utf8mb4'로 변경, Collate = 'utf8mb4_unicode_ci'로 변경.
  * XSS 공격을 막기위해 EscapeHtml 내용과 UnescapeHtml 내용을 각각 따로 데이터베이스에 저장하였다.
 
-#### 3. 관련 코드 URL
+## 3. 관련 코드 link
 
 * [PostController.java](https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/java/com/board/project/blockboard/controller/PostController.java)
 * [PostService.java](https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/java/com/board/project/blockboard/service/PostService.java)
 * [postEvent.js](https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/resources/static/js/event/postEvent.js)
 * [postAjax.js](https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/resources/static/js/ajax/postAjax.js)
-
-
-
