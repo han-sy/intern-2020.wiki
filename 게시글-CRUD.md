@@ -8,12 +8,12 @@
 * 수정/삭제 버튼은 현재 로그인한 유저와 게시글 작성자가 같을 경우에만 표시된다.
   * 게시글 작성
     * [게시판 명], [게시글 제목], [게시글 내용] 을 입력할 수 있다.
-    * 제목이나 내용이 비어있을 시, 서버로 요청을 보내지 않는다.
+    * 제목이나 내용이 비어있을 시, 서버로 요청을 보내지 않고 혹시나 보내지더라도 서버에서 한번 더 Validation을 진행한다.
   * 게시글 수정
-    * 수정할 게시글의 id를 서버로 보내 해당 게시글의 정보를 불러와 에디터에 미리 로드한다.
-    * [게시판 명], [게시글 제목], [게시글 내용] 을 입력할 수 있다.
+    * [게시판 명], [게시글 제목], [게시글 내용] 수정이 가능하다.
   * 게시글 삭제
-    * 삭제 버튼을 누르면 보관되지 않고 즉시 삭제된다.
+    * 일반 게시판에 있는 글들을 삭제하면 휴지통으로 이동된다.
+    * '임시보관함' 이나 '휴지통'에 있는 게시글을 삭제하면 영구삭제가 된다.
   * 게시글 검색
     * [제목], [작성자], [내용], [제목+내용]을 검색옵션으로 설정할 수 있다.
     * 검색한 결과는 게시글 목록창에 표시된다.
@@ -34,10 +34,12 @@
 * 추후 스티커(이모지) 삽입을 위해 테이블 Character Set 변경
 
   * 'Post' 테이블의 'post_content' Column만 Character Set을 'utf8' -> 'utf8mb4'로 변경, Collate = 'utf8mb4_unicode_ci'로 변경.
+ * XSS 공격을 막기위해 EscapeHtml 내용과 UnescapeHtml 내용을 각각 따로 데이터베이스에 저장하였다.
 
 #### 3. 관련 코드 URL
 
 * [PostController.java](https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/java/com/board/project/blockboard/controller/PostController.java)
+* [PostService.java](https://github.com/han-sy/intern-2020/blob/develop/blockboard/src/main/java/com/board/project/blockboard/service/PostService.java)
 * [postEvent.js](https://github.com/han-sy/intern-2020/blob/feature/postAjax/blockboard/src/main/resources/static/js/event/postEvent.js)
 * [postAjax.js](https://github.com/han-sy/intern-2020/blob/feature/postAjax/blockboard/src/main/resources/static/js/ajax/postAjax.js)
 
