@@ -91,7 +91,7 @@
 
 ### 답글페이징
 
-![image-20200228174845519](C:\Users\dongwook\AppData\Roaming\Typora\typora-user-images\image-20200228174845519.png)
+![image](https://user-images.githubusercontent.com/36303777/75525343-0ae84100-5a53-11ea-9d16-ec2640773d10.png)
 
 답글더보기를 통한 페이징 
 
