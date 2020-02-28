@@ -9,9 +9,10 @@
 * 기능 조회는 아래사진과 같이 가능합니다.
   ![image](https://user-images.githubusercontent.com/36303777/73608867-54d43780-460b-11ea-9b1e-372e7543a9c4.png)
 * 기능변경은 아래사진과 같이 보입니다.
-  ![image-20200202223245701](C:\Users\dongwook\AppData\Roaming\Typora\typora-user-images\image-20200202223245701.png)
+  ![image](https://user-images.githubusercontent.com/36303777/75503338-bde77900-5a18-11ea-9bcc-9c905ff3d8fb.png)
 
-
+* 댓글 off 시 댓글이 필요한 추가기능은 숨겨집니다. 또한 보이지 않는 기능들은 모두 off 상태입니다.
+  ![image](https://user-images.githubusercontent.com/36303777/75503376-cfc91c00-5a18-11ea-9feb-b0f6dc913945.png)
 
 ### 테이블 구조
 
